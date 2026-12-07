@@ -140,3 +140,6 @@ Retnuh charged the gargoyle in the doorway, and it took him in its talons, pinne
 
 Caught at the churchyard by the Order of Contentment, Retnuh pleaded with them at length (trout came into it) before Virro threw dirt in the plumed knight's face and they ran. He fled across the rooftops, fell through a rotten roof into a stockyard, and was chased by a [[Saber-Toothed Tiger|saber-toothed tiger]] to the burgomaster's mansion, where [[Victor Vallakovich]] knocked him out with a wave of thunder. He woke, ran into the one-armed vampire and was knocked out again, and woke a second time to find [[Volenta Popofsky]] smiling down at him.
 
+## Session 8 - Unrest and memories
+
+Retnuh arrived at [[St. Andral's Church]] with [[Volenta Popofsky]] after the ritual. When the crowd in the square turned on the party, he tried to subdue them with intimidation, without success. In the burgomaster's mansion he found [[Victor Vallakovich|Victor]]'s room, and with [[Virro]] discovered Victor's notes on teleportation and two skeleton cats.

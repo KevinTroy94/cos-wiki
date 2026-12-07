@@ -15,6 +15,8 @@ When Edric refused, she drew a sword far too large to have been hidden behind he
 
 At [[St. Andral's Church]] the threshold held her, since she could not cross uninvited. She charmed a frightened passer-by into opening the doors and saying "Please. Come in," then stepped inside, where Ignacious, Edric, Virro and a knight of the [[Order of Contentment]] held her off while Ireena and [[Father Lucian]] completed the ritual.
 
+When the white flash faded, she was gone. All that remained where she had stood was her greatsword, upright in the flagstones with its tip buried in the floor.
+
 > [!dmspoiler]
 > Anastrasya is one of Strahd's three brides, a [[Vampire Spawn]] who rests in his tomb in Castle Ravenloft. Module text:
 >

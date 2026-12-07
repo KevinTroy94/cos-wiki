@@ -39,6 +39,8 @@ She was waiting at the church when the others returned, and went with Edric and 
 
 During the attack on Vallaki, she carried the bones of St. Andral from the [[Coffin Maker's Shop|coffin maker's shop]] to the church while [[Anastrasya Karelova]] chased her through the streets with lightning, looking at her with an intense familiarity and hatred. Ireena reached the church first and, with [[Father Lucian]], completed the ritual.
 
+At the burgomaster's mansion, [[Izek Strazni]] looked at her with fierce intensity and said he was the only one who kept her safe, and that he missed her. Ireena said she had never met the man before in her life.
+
 > [!dmspoiler]
 > Kolyan found Ireena as a girl at the edge of the Svalich Woods near the Pillarstone of Ravenloft, with no memory of her past. He adopted her and loved her dearly. Ireena never knew. [[Father Donavich]] knows.
 >

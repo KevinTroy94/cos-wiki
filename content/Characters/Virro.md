@@ -160,3 +160,6 @@ When the [[Animated Rug of Smothering|rug]] let go of Edric and ensnared him ins
 
 Caught at the churchyard by the Order of Contentment, Virro threw grave dirt in the plumed knight's face, shouted "Eat shit" and bounded off. In the streets he freed [[Volenta Popofsky]] from two guards and pointed her at three more. At the church he held the line against [[Anastrasya Karelova]].
 
+## Session 8 - Unrest and memories
+
+When [[Baron Vargas Vallakovich|the Baron]] blamed the attack on bandits, Virro was loud and convincing in insisting there had been monsters in the streets, and the crowd was riled. He tried to quell them, then ran off to fetch [[Father Lucian]], who also failed. In the burgomaster's mansion he came upon a tall mirror on a dark landing, where a featureless figure of shadow stood in place of his reflection. He asked it whether it had seen a Vistani girl. It breathed on the glass and wrote **name** in the fog, and when he said "Arabelle," a wide, wicked grin split its face and it was gone. He threw the mirror to the floor in a panic, and it shattered. Afterwards he and [[Retnuh]] found [[Victor Vallakovich|Victor]]'s notes on teleportation and two skeleton cats.

@@ -10,3 +10,4 @@ Young Vistani girl, daughter of [[Norella]], a jeweler at the camp near the [[Ri
 
 According to [[Morgantha]], Arabelle is in Vallaki. She has been separated from [[Krogarov]] and taken by a man named [[NPCS/Izek Strazni|Izek Strazni]], and the town militia had her last.
 
+From the Vallakovich butler, [[Edric Storm|Edric]] learned that Arabelle had passed through the burgomaster's mansion and had been sold to a [[Vistani]] man for a modest sum. The carriage that left afterward went north.

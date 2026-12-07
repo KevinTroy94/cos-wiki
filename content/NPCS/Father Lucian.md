@@ -15,6 +15,8 @@ When the party returned from [[Sunset Lodge]], he recognised the name **Van der 
 
 On the night of the attack, [[Ireena Kolyana|Ireena]] brought the bones of St. Andral back to him, and the two of them worked through the ritual while the party held [[Anastrasya Karelova]] off at the door. It ended in a white flash of light seen across town.
 
+Looking over what remained of the ritual, he noted that the spell had worked even without the skull, which was missing from the bag of bones. When the crowd turned on the party in the square, [[Virro]] fetched him to calm them, but he failed too.
+
 > [!dmspoiler]
 > "Father Lucian Petrovich (LG male human **priest**) oversees the church and does his best to raise spirits. Assisting him is an orphan and altar boy named Yeska (LG male human noncombatant). A brawny lad with a perpetually furrowed brow named Milivoj tends the grounds and digs graves."
 >

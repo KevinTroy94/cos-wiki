@@ -21,6 +21,8 @@ As the brawl at the inn spread, several of the quieter drinkers stepped in witho
 
 During the attack on Vallaki, [[Virro]] found her being dragged along by two guards of the Order. He kicked one loose, she punched the other, and when three more stepped out ahead, she went at them with pure joy. Later she found [[Retnuh]] unconscious in the street, and was standing over him, smiling, when the light flashed from the church.
 
+She and Retnuh arrived at [[St. Andral's Church]] together after the ritual.
+
 > [!dmspoiler]
 > Volenta is one of Strahd's three brides, a [[Vampire Spawn]]. Module text, Strahd's tomb in Castle Ravenloft:
 >

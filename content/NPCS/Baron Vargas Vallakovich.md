@@ -23,6 +23,10 @@ His two basset hounds are not what they seem. When [[Retnuh]] knelt to feed them
 
 His son, [[Victor Vallakovich]], was out front of the mansion during the attack on Vallaki, and knocked [[Retnuh]] out with a wave of thunder.
 
+After the attack, with the [[Order of Contentment]] arrayed around him, he told the town not to let the night rattle them, and added, almost cheerfully, that there would be fewer mouths to feed. The crowd's answer came ragged and out of step. He blamed the attack on bandits and insisted that Vallaki was, and always had been, safe from monsters. When the party protested and the crowd turned, he retreated to his mansion, flanked by guards.
+
+There, he and [[Ignacious Teegan|Ignacious]] disagreed at once on how the town should be governed. "You can't give in to darkness," the Baron said. Ignacious answered that darkness is something you have to go through, and vowed to return and kill the Baron if the crowd didn't do it first.
+
 > [!dmspoiler]
 > The burgomaster, Baron Vargas Vallakovich (NE male human **noble**), is a ruthless heel who prides himself on his good breeding and finely honed leadership skills. Baron Vallakovich has deluded himself into believing that hope and happiness are the keys to Vallaki's salvation. If he can make everyone in Vallaki happy, the burgomaster thinks that the town will somehow escape Strahd's grasp and return to the forgotten world whence it came.
 >

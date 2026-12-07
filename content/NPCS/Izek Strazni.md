@@ -15,6 +15,8 @@ He is the captain of the [[Order of Contentment]]. Easily seven feet tall, he fo
 
 According to [[Gadof Blinsky]], Izek demands a new doll from the toymaker each month in lieu of taxes. The dolls are made in the exact likeness of Ireena. Blinsky has no idea what they are for.
 
+After the attack, when the crowd in the square turned on the party, Izek raised his mangled right arm and a gout of flame burst from it. He meant it to calm them, but it only made things worse, and one of his lieutenants was pulled down and badly beaten before the party dragged him free. At the burgomaster's mansion he looked at [[Ireena Kolyana|Ireena]] with fierce intensity, and told [[Edric Storm|Edric]] and [[Ignacious Teegan|Ignacious]] that he was the only one who kept her safe, and that he missed her. Ireena said she had never met him before in her life. Izek was visibly stricken.
+
 > [!dmspoiler]
 > Izek and his sister were born in Vallaki. One morning, their father and their uncle took them fishing on Lake Zarovich. On the way back to town, a dire wolf attacked Izek and bit off his right arm. His father carried Izek back to town while his uncle distracted the beast. His sister ran and hid in the woods and was never seen again.
 >
