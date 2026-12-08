@@ -86,3 +86,5 @@ Orc Barbarian
 ## Background
 
 *To be added.*
+
+Joins the party in Session 10.

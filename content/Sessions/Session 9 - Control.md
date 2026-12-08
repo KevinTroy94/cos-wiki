@@ -1,0 +1,11 @@
+-party meets up with Fiona Wachter
+-fiona suggests they kill vargas
+-Ignacious killed vargas
+-the gang takes victor with them
+-fiona is installed as mayor
+-the gang travels north in search of arabelle, bluto and krogarov
+-bodytaker plant encounter
+-the gang encounters volenta
+-Lake encounter
+-strahd encounter
+-retnuh dies 

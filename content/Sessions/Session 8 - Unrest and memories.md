@@ -36,7 +36,7 @@ A wide, wicked grin split the featureless face, and the figure was gone.
 
 Virro threw the mirror to the floor in a panic, and the glass shattered.
 
-Upstairs, Retnuh found [[Victor Vallakovich|Victor]]'s room (describe it), and together with Virro he discovered Victor's notes on teleportation and two skeleton cats.
+Upstairs, Retnuh found [[Victor Vallakovich|Victor]]'s room. It was neat in the way of someone who has been told to be neat. The bed was made with hospital corners, and over the headboard hung a banner reading _ALL WILL BE WELL_, its stitching a little too tidy. The carpet was worn bare in a line from bed to desk, as if someone paced it all night, and the long shelf of books against the wall had every spine turned inward, so it looked like a row of blank pages. The desk was buried in notes. Page after page was covered in Victor's cramped handwriting, diagrams of circles inside circles, arrows from one point to another, and the same word underlined again and again: _teleportation_. Some of the notes were crossed out, and some had burn marks at the edges. Under the desk, two skeleton cats watched Retnuh and Virro with empty sockets, and neither one moved until Virro stepped closer.
 
 ![[Pasted image 20261117152328.png]]
 
