@@ -133,7 +133,7 @@ Virro freed him from the rug. Back in Vallaki, he asked [[Father Lucian]] about 
 
 In the [[Coffin Maker's Shop|coffin maker's shop]], [[Anastrasya Karelova]] demanded the bones. Edric refused, "Vile creatures, leave this house at once!", and radiance burst from him through the whole building. He staked a vampire in its coffin with Ignacious' help, dodged under Anastrasya's mist and passed the bones to Ireena at the door. On the way to the church he stopped to free a man from a pillory, but a knight of the Order fell on him and he had to abandon the man, the hardest thing he did that night. At the church he held the line against Anastrasya.
 
-## Session 8 - Unrest and memories
+## Session 8 - Unrest
 
 When the crowd in the square turned on the party, Edric used a cantrip to make his voice boom across the square, then cast *create water* and made it rain, hoping the downpour would break up the fighting. It didn't. At the burgomaster's mansion he and Ignacious spoke with [[Izek Strazni]], and from the Vallakovich butler he learned that [[Arabelle]] had passed through the mansion and been sold to a [[Vistani]] man for a modest sum. The carriage that left afterward had gone north.
 

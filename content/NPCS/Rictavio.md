@@ -1,8 +1,8 @@
 ---
-Status: "Alive"
+Status: Alive
 Location: "[[Blue Water Inn]]"
-First met: "[[Session 8 - Unrest and memories]]"
-Affiliation: "Unaffiliated"
+First met: "[[Session 8 - Unrest]]"
+Affiliation: Unaffiliated
 ---
 A guest at the [[Blue Water Inn]] in [[Vallaki]]. The party met him there after the attack on the town. He explained where the [[Saber-Toothed Tiger|saber-toothed tiger]] had come from, and seemed worried about its death.
 

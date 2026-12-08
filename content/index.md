@@ -4,7 +4,7 @@ title: "Curse of Strahd: Player Wiki"
 
 Welcome to the player wiki for our Curse of Strahd campaign.
 
-Latest session: [[Session 8 - Unrest and memories]]
+Latest session: [[Session 8 - Unrest]]
 
 ## Browse by section
 

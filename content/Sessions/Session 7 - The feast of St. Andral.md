@@ -116,4 +116,4 @@ Retnuh awoke once more to see Volenta looking down at him. The vampires that had
 
 From the direction of the church, a white flash of light erupted and illuminated Volenta’s smile.
 
-PREVIOUS -> [[Session 6 - Resting place]] | | NEXT -> [[Session 8 - Unrest and memories]]
+PREVIOUS -> [[Session 6 - Resting place]] | | NEXT -> [[Session 8 - Unrest]]

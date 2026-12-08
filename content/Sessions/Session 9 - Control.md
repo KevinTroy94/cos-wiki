@@ -1,11 +1,113 @@
--party meets up with Fiona Wachter
--fiona suggests they kill vargas
--Ignacious killed vargas
--the gang takes victor with them
--fiona is installed as mayor
--the gang travels north in search of arabelle, bluto and krogarov
--bodytaker plant encounter
--the gang encounters volenta
--Lake encounter
--strahd encounter
--retnuh dies 
+> [!dmspoiler]- Cliffnotes
+> -party meets up with Fiona Wachter
+> -fiona suggests they kill vargas
+> -Ignacious killed vargas
+> -the gang takes victor with them
+> -fiona is installed as mayor
+> -the gang travels north in search of arabelle, bluto and krogarov
+> -bodytaker plant encounter
+> -the gang encounters volenta
+> -Lake encounter
+> -strahd encounter
+> -retnuh dies
+
+Something in Ignacious' pocket began to hum, a low, steady thrum like a bell struck underwater. His fingers closed on the amulet Ernst Larnak had given him, and he felt the vibration run up his arm. With some effort, he made out a faint resonance of evocation magic in it, and concluded that it was trying to send a message.
+
+After a little study, the group worked out that it held a _sending_ spell. Ignacious ran his thumb across the red stone at its centre, cut like a ruby and warm to the touch. As he did, a buzzing filled his head and shaped itself into words he could understand.
+![[Pasted image 20261208163307.png]]
+"The enemy of my enemy is my friend. Come out the back of the manor through the garden. Hear what Lady Wachter has to say." Ignacious and Edric wondered if there was more to the message, but the sending spell usually only allows short messages. Edric looked outside the kitchen window at the rear of the manor for anything unusual.
+
+Beyond the overgrown, neglected garden stood a carriage the colour of a bruise. Its body was a deep plum, nearly black, with every edge picked out in thin lines of burgundy. A row of spiked finials ran along the roofline like the crown of a very small, very unfriendly cathedral, the roof itself drooped in a scalloped canopy of dark cloth. A pair of pale horses stood motionless in the traces and beside them stood two figures. 
+
+![[Untitled.png]]
+
+Meanwhile, Virro and Retnuh's exploration of the attic bedroom was cut short by the shrill voice of Victor Vallakovich behind them.
+
+"…are you guys here to kill me and rob me?" he probed, his attempt at nonchalance betrayed by the crack in his adolescent voice.
+
+As Virro and Retnuh turned around, a look of recognition washed over him. "You ARE here to kill me…
+
+"Because I kinda..."
+
+"Killed me?" ventured Retnuh. "Nah, I got better." His face barely registered an emotion as his attention turned to the teleportation circle in the corner. "Does that work?"
+
+"Oh, eh, kinda. None of the test subjects have come back, but that's probably good, because it can't be worse than being here."
+
+Victor began to deflate as the realisation set in that the duo weren't going to kill him. The sound of the angry mob outside could be heard faintly.
+
+Virro asked after the skeletal cats and where Victor had got them.
+
+"Oh, yeah, that's Geeb, and, ehh…" He looked around the detritus for the second one. "That one there is Seery."
+
+Victor realised this wasn't a sufficient explanation and offered, "I made them" as if that settled it.
+
+He went on to explain that they were composites, undead made from pieces of other undead. His voice betrayed a fondness for them.
+
+The three talked for some time, until Retnuh fistbumped him and said, "You should come with us. It's not going to be safe here."
+
+After some discussion, Victor began to pack his bag, a single ungainly backpack stuffed with books. There was almost enough room left for both cats, who he tried to fit in anyway.
+
+The group reunited downstairs. Virro and Retnuh Introduced their young (word for someone that follows? not apprentice or protoge) to Edric, Ignacious and Ireena. 
+Ireena regarded the wiry boy with the colossal backpack with some suspicion before the group ventured outside to meet lady wachter. 
+The roaring crowd calling for the barons head could be heard even from the back of the manor as soon as they stepped outside and headed toward the muted purple carriage.
+
+Lady Fiona Wachter was a tall, composed woman with dark hair streaked silver at the temples and at the front. Her dark hair was swept up and back into a tall, rigid crest. (combine these sentences??). She wore a plum coloured gown and emerald jewellery. She regarded the party in an analytical fashion, as if sizing them up to eat them or assess them for a job.
+(need more)
+
+
+![[Pasted image 20261208173304.png]]
+
+Ernst Larnak stood a half-step behind Lady Wachter, as though he'd been told once exactly where to stand and never forgotten it. He was a lean man in his thirties, with brown hair swept back off a sharp face and a neat dark moustache. He wore a fitted jerkin of dark purple leather.
+
+![[Pasted image 20261208173521.png]]
+
+
+Lady Wachter was the first to speak.
+
+"Good evening," she said, inclining her head backwards. "I have heard a great deal about you. Your reputation precedes."
+
+Her voice was dry and precise, clipped at the edges like a well-cut hedge, unhurried and confident. 
+
+"I invited you to dine at Wachterhaus and received no correspondance"
+
+"We were rather wrapped up in saving the town from vampires," Ignacious offered.
+
+"Yes, of course. Dreadful business, that."
+
+The party introduced themselves. Lady Wachter knew Victor by name only, never having laid eyes on him, such was his reclusiveness. She looked over his slender frame and clicked her tongue. "Child, you really should eat more."
+
+"And Ireena" She continued, "I came to visit your father when you were this tall". Her hand reached down to the side of her waist.
+
+Then she turned back to the group and her voice lost all its warmth. "I shall be plain. The people have spoken, and the Baron has to go."
+
+"And who would replace him?" Edric asked. "You?"
+
+Lady Wachter's reaction was controlled and precise. "In a change of leadership, the only suitable candidates are those with the coffers to keep the guards paid and to fund repairs for the damage wrought under Vargas' leadership. Otherwise, we will have war within the township. The candidates, therefore, are myself and Vasili von Holtz, a fellow noble who is not currently in town, though he is expected to move into Kozlov Manor, should you feel this matter can wait a few weeks." Her pitch rose slightly, as though the suggestion were a joke shared between them.
+
+The party asked what she would do with the order of contentment. Lady Wachter explained that they would become a formal order of town guards, ditching the "garish" smiling sun motif. 
+
+"You may wait for the crowd to assail the manor and the bloodbath that follows," Lady Wachter said, "or you may act now, while it can still be done quietly."
+
+The group decided on decisive action (fix this) and ventured inside, with Ireena and Victor remaining at the carriage with the Wachters. 
+
+In the study where Ignacious had left him, he found Vargas Vallakovich attempting to barricade the door. As the party kicked it open and sent his makeshift barricade (fix, dont use barricade twice) to the floor, vargas tumbled back on himself and fell prone. 
+
+"You! You're back," he gasped, scrambling up on one elbow. "Let's not do anything in haste." Edric closed the door behind them. "We can come to an arrangement. All can be well!"
+
+There was a pause. Then the Baron drew breath to call for his guards, and the cry was cut short by Ignacious' blade, driven through his chest. (change this?)
+
+A short while later Ignacious appeared to the crowd at the front of the manor from behind with a dripping burlap sack. From it he drew the head of Vargas Vallakovich and proclaimed that it was done. 
+"The Baron is dead" "his reign is over"
+The crowd was brought to a stunned silence, the order of contentment exchanged harried looks, their swords half raised.
+
+Ignacious went on to pacify the crowd, explaining that the order of contentment would be converted to a knightly order of guardsmen for the city and that Lady Fiona Wachter would take over for a short while in the interim.
+
+Lady Wachter addressed the crowd and offered recompense for anyone who suffered damages in the attack. 
+"The time for forced smiles is over. The time for crude punishment is over. The time for Vallaki is over."
+The crowd cheered. 
+"A new town needs a new name." She paused. "Wachterburg." She uttered decisively.
+
+With the crowd pacified and the Order of Contentment left rudderless, the party resumed the search for Arabelle.  Since Edric had learned from the Vallakovich butler that Arabelle was last seen in a carriage headed north toward lake zarovich, the gang retrieved their horses from the stables and rode north. Virro remembered the ghast in the mirror that smiled when he said Arabelles name and the group picked up their pace. 
+
+(bodytaker plant encounter)
+![[Pasted image 20261208183415.png]]

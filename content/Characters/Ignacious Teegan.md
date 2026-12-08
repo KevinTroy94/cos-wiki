@@ -187,6 +187,6 @@ In the coffin maker's shop, Ignacious reswore his oath, taking up the Oath of De
 
 In the [[Coffin Maker's Shop|coffin maker's shop]] he staked a vampire as it rested, and drove home Edric's stake into a second. Surrounded by three vampire spawn, he cried "No better stand... for the son of Ilmater!" and crashed into them in a burst of light. In the street, the yawning vampire caught him by the throat. He took its arm off at the elbow, and [[Keneticut]] arrived to carry him away. At the church he held the line against [[Anastrasya Karelova]].
 
-## Session 8 - Unrest and memories
+## Session 8 - Unrest
 
 Ignacious tried to reason with the crowd in the square, without success. At the burgomaster's mansion he and Edric spoke with [[Izek Strazni]]. Then he ran into [[Baron Vargas Vallakovich|the Baron]], and the two immediately disagreed on how the town should be governed. When the Baron said, "You can't give in to darkness," Ignacious retorted that darkness is something you have to go through, and hold on to, in order to learn from it, and loudly proclaimed that people should be allowed to express sadness. As it grew heated, he vowed to return and kill the Baron if the crowd didn't do it first. At that moment, the necklace [[Ernst Larnak]] gave him began to glow red.
