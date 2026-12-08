@@ -109,5 +109,29 @@ The crowd cheered.
 
 With the crowd pacified and the Order of Contentment left rudderless, the party resumed the search for Arabelle.  Since Edric had learned from the Vallakovich butler that Arabelle was last seen in a carriage headed north toward lake zarovich, the gang retrieved their horses from the stables and rode north. Virro remembered the ghast in the mirror that smiled when he said Arabelles name and the group picked up their pace. 
 
-(bodytaker plant encounter)
+The road north ran thin and grey between the trees, and the horses took it at a hard trot. Somewhere past the last of Vallaki's lamplight, the mist thickened and the party slowed. At a bend in the road they found a wagon sitting crooked in the verge, one rear wheel missing, its axle dug into the dirt.
+
+Two men stood beside it. Their clothes were wrong for Vallaki: heavy, old-fashioned garments cut in a style no one in town wore, in dull colours that seemed to belong to a different time.
+
+Neither of them turned fully to face the riders. When they did speak, it was a half-beat too late, as though each was waiting for the other to begin. A wheel had come off the wagon, one explained, and they had been trying to fix it when they heard a girl crying in the woods.
+
+"You never know what could be in the woods here," said the other, very evenly, and neither moved toward the trees.
+
+The party decided they were cowards, or thieves, or both, and left them to it. As Edric rode past, one of the men brushed against his arm. Edric looked down and found his sleeve damp, wet and cold like grass in the morning with the dew still on it. He rubbed at it and said nothing. Behind them, the two men stood very still and watched the riders go.
+
+The crying was real. It rose thin and clear through the trees, and Retnuh turned his horse toward it without a word. The others followed him off the road and into the woods.
+
+Retnuh was riding Bucephalus, and Victor sat behind him, perched on the horse's rump with his enormous backpack hugged to his chest. It was clear from the way he sat that he had never been this close to a horse that size. "He's, uh. He's looking at me," Victor whispered. Bucephalus blew a long, unimpressed breath through his nostrils and turned his head forward again. Victor stared at the back of the horse's head for a few seconds, then very carefully steadied himself. "Right," he said. "Good. Great."
+
+The trees opened onto a wide, level clearing, ringed with foliage in vivid, unnatural amber, bright as a lamp in the grey dusk. In the middle of it, a girl knelt in the grass. She was small and pale, with blonde hair so long it fell down her back and spread across the ground around her, glinting in the amber light. She was crying quietly, and she did not look up.
+
+Retnuh rode toward her. The others followed at a distance, calling out, and the clearing swallowed the sound.
+
+Suddenly the grass heaved and split, and something vast rose beneath the girl, lifting her up on it like a lure on a stalk. A mass of bruise-coloured flesh broke the surface, studded with glassy bulbs and ringed with mouths, row upon row of them, each lined with yellow thorns. Barbed tendrils whipped out of the foliage on every side, and a great curved crest of purple and green reared up and over the clearing, thorns dripping. The girl's hair was not hair at all. It streamed down from the creature's body in long grey-gold threads, and its tips twitched and curled.
+
+Retnuh had no time to turn the horse. A mouth the size of a (appropriate sized item?) opened beneath him and the creature swallowed the horse and its riders in a single heaving gulp. Bucephalus's whinny cut off in the middle.
+
+Behind the party, the two strange gentlemen came shambling out of the trees, unhurried and wrong, their stiff arms hanging open, and blocked the way back.
 ![[Pasted image 20261208183415.png]]
+
+(TBC)
