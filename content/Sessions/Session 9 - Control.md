@@ -51,7 +51,7 @@ The group reunited downstairs. Virro and Retnuh Introduced their young (word for
 Ireena regarded the wiry boy with the colossal backpack with some suspicion before the group ventured outside to meet lady wachter. 
 The roaring crowd calling for the barons head could be heard even from the back of the manor as soon as they stepped outside and headed toward the muted purple carriage.
 
-Lady Fiona Wachter was a tall, composed woman with dark hair streaked silver at the temples and at the front. Her dark hair was swept up and back into a tall, rigid crest. (combine these sentences??). She wore a plum coloured gown and emerald jewellery. She regarded the party in an analytical fashion, as if sizing them up to eat them or assess them for a job.
+Lady Fiona Wachter was a tall, composed woman with dark hair streaked silver at the temples and at the front. Her dark hair was swept up and back into a tall, rigid crest. (combine these sentences??). She wore a plum coloured gown and emerald jewellery. She regarded the party in an analytical fashion, as if sizing them up for a job or to eat them.
 (need more)
 
 
@@ -132,6 +132,8 @@ Suddenly the grass heaved and split, and something vast rose beneath the girl, l
 Retnuh had no time to turn the horse. A mouth the size of a (appropriate sized item?) opened beneath him and the creature swallowed the horse and its riders in a single heaving gulp. Bucephalus's whinny cut off in the middle.
 
 Behind the party, the two strange gentlemen came shambling out of the trees, unhurried and wrong, their stiff arms hanging open, and blocked the way back.
+
+
 ![[Pasted image 20261208183415.png]]
 
 (TBC)
