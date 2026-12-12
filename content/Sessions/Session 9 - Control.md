@@ -136,4 +136,58 @@ Behind the party, the two strange gentlemen came shambling out of the trees, unh
 
 ![[Pasted image 20261208183415.png]]
 
-(TBC)
+Inside the plant, it was dark and wet and warm. Retnuh found himself pressed against the slick walls of a chamber that pulsed in time with some enormous, slow heartbeat, with Bucephalus thrashing beside him and Victor clinging to the saddle behind. The air was thick with a sweet, rotten smell, and the walls were slick with something that stung. It took Retnuh a moment to understand that the sting was on his skin. The plant was dissolving them. The leather of Bucephalus's tack began to blister and fall away, and the horse screamed.
+
+Victor reacted exactly as anyone would. He shrieked, scrabbled up the horse's back, and shrieked again.
+
+Outside, Virro had put distance between himself and the clearing. He drew his bow, steadied himself, and loosed arrow after arrow at the monstrous plant, each one sinking into its hide with a wet thud and no visible effect.
+
+The two odd gentlemen closed in on him unhurried, their stiff arms hanging, their faces blank. One of them stepped within arm's reach of Virro.
+
+Then a blade erupted from his chest.
+
+It was a large knife, driven clean through from behind, and for a moment the man simply looked down at the point as though it were a curiosity. Behind him, wiping her hand on her skirt, stood Volenta.
+
+"Good to see you," Virro called, and meant it.
+
+Volenta smiled quietly and pulled her knife free.
+
+Inside the plant, Retnuh threw himself against the walls with everything he had. The flesh gave and stretched, then held. He tried again, and again it held. The pressure around them rose with every breath. Victor was losing consciousness, his head lolling, but even as he went slack he kept one arm wrapped tight around his backpack, holding it carefully against his chest.
+
+Outside, Ignacious dropped to one knee and called on the power of Ilmater. A pale, steady light gathered around his blade, soft as candlelight and promissory as the morning sun, and when he rose it cast long shadows across the clearing. He drove the blade into the plant's swollen underbelly and dragged it down. The flesh split with a rush of fluid and the light poured in.
+
+Bucephalus, Victor and Retnuh tumbled out onto the grass in a heap. Retnuh rolled over, gasping, and the horse staggered to its feet, shaking. Victor tried to stand too. He made it halfway up, swayed, and fell to the ground unconscious.
+
+The plant took the wound badly. Its tendrils lashed across the clearing, and its enormous bulk rolled into the party, knocking them flat and flattening whoever it landed on. The fight that followed was long and miserable. Every time someone got to their feet, something heavy and wet knocked them down again, and the clearing was soon churned to mud. Eventually Retnuh ducked under a tendril, got close enough to see the inside of the thing's mouth, and put his axe through it. The plant shuddered once and stopped.
+
+In the quiet afterwards, the party turned to Volenta, who was standing a little apart from the wreckage with her knife already clean.
+
+"That was fun," she said.
+
+She looked from face to face and adjusted her skull mask before stating flatly, "I knew it was worth following you guys."
+
+![[Pasted image 20261212130514.png]]
+
+They cleaned themselves up as well as they could and rode for Lake Zarovich with haste.
+
+The lake lay at the bottom of a long slope, vast and black and perfectly still. There wasn't a ripple on it from shore to shore, and the mist lay on the surface without moving, so that it looked less like water than a sheet of dark glass someone had laid across the valley. No stars showed in it. No moon either. The far shore was a rumour of darker shadow.
+
+A figure lay dead on the stones at the water's edge. He was a Vistani, a broad man somewhere past middle age, with dark curls going grey at the temples and a bright red sash knotted at his waist. His coat was heavy and well mended, and his fingers were thick with rings. He lay on his side with his arm flung out, tangled with something beside him as though the two had gone down together.
+
+The something was a stain. It was dark, flat and man-shaped, spread across the stones like spilled ink, with a head, shoulders and the outline of an arm still stretched toward Krogarov's hand. Virro looked down at it and knew it at once. It was the shape from the mirror in Vallaki.
+
+Blood ran out from the pair of them in a wide, spreading ring, and the stones drank it hungrily.
+
+Edric was the one who saw the boat. Far out on the water, a small rowboat sat dead centre in the stillness, and in it a man stood over a large burlap sack. The sack was writhing.
+
+Virro was in the lake before anyone else had said a word. He bounded down the shore and dove into the dark, silent water, and Ignacious, Edric and Retnuh went in after him.
+
+The water was cold, but not like any cold they knew. It had no current and no give, and it closed around them as though it had been waiting. It tasted of old coins. Sound went flat and far away, and every stroke seemed to take longer than it should. The surface behind them smoothed over without a ripple, as if they had never entered, and the feeling came over each of them, separately and at the same time, that something below was paying close attention.
+
+Edric cast light, and the lake bed leapt into view.
+
+It was lined with skulls and bones. They covered the bottom in a pale, silent carpet, small ones and large ones, thousands upon thousands, stretching away until the light gave out.
+
+Virro reached the boat first. A man stood in it, with a vacant stare and a face with nothing behind it, and this was Bluto. He hoisted the sack over the side. Muffled, panicked sounds came from inside it. Then it plunged into the black water and began to sink.
+
+Virro dove in after it.
