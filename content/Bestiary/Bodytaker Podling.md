@@ -1,3 +1,8 @@
+Figures in the shape of people that work alongside the [[Bodytaker Plant|bodytaker plant]], drawing travellers toward it. They are not quite right: they don't fully face the people they speak to, they answer a half-beat too late, and their clothes can be out of time. Their touch is wet and cold, like grass with the morning dew still on it. They move unhurried, with stiff arms hanging open.
+
+**Encounters**
+
+- [[Session 9 - Control|Session 9]]: two men in heavy, old-fashioned clothes stood by a broken-down wagon on the road north of [[Vallaki]], claiming they had heard a girl crying in the woods. One brushed [[Edric Storm|Edric]]'s arm and left his sleeve damp. They followed the party to the plant and blocked the way back, and [[Volenta Popofsky|Volenta]] drove a knife through one of them from behind.
 
 > [!statblock]
 > **Bodytaker Podling**

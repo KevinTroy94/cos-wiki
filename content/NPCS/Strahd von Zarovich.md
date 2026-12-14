@@ -23,6 +23,14 @@ Asked whether anyone in this land looked out for him, the stranger named a girl:
 
 When Retnuh rode back into the village and told the others where the horse had come from, the mood soured the moment he mentioned Strahd's name. He relayed the offer: Strahd could help them understand the curse and the mists. Ireena refused. She will go to the castle "when I am ready to bring the fight to him myself. Not before." She has since proposed using Buccephalus to feed Strahd misinformation.
 
+## On the Road from Lake Zarovich
+
+He waited for the party by the roadside as they rode back from [[Lake Zarovich]]. "You have not yet brought Ireena Kolyana to me," he told [[Retnuh]], "yet I see her here amongst you." When Retnuh told him to learn some patience, Strahd drew two fingers across the air and the sound went out of the world around Retnuh. At his nod, [[Buccephalus]] reared and shot into the sky.
+
+"I fear you are not taking me seriously," he said to [[Ignacious Teegan|Ignacious]] and [[Ireena Kolyana|Ireena]]. "Though I must thank you for returning my belongings." With a gesture like plucking invisible strings, he made the armour Ireena was wearing throw her from the horse and walk her toward him like a puppet.
+
+"It is time that you see just how much control I have had over every aspect of your lives here." He lifted the silence from Retnuh just as [[Volenta Popofsky|Volenta]] ran him through. "And thank you for returning my wife to me."
+
 > [!dmspoiler]
 > **From Session 3:** Strahd now knows Edric's and Retnuh's names. Buccephalus can act as a scrying focus that Strahd sees through. The crest on the wagon door is Strahd's crest.
 >

@@ -5,6 +5,6 @@ Known Members
 - [[Laszlo, The Storyteller]]
 - [[NPCS/Madam Eva|Madam Eva]], the fortune teller
 - [[Norella]], a jeweler, Arabelle's mother
-- [[Bluto]], Arabelle's father, last seen heading to the lake
-- [[Arabelle]], missing, believed to be in Vallaki
-- [[Krogarov]], last seen with Arabelle
+- [[Bluto]] (deceased)
+- [[Arabelle]], rescued from [[Lake Zarovich]]
+- [[Krogarov]], Arabelle's father (deceased)

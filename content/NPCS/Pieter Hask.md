@@ -1,5 +1,5 @@
 ---
-Status: "Deceased"
+Status: "Dead"
 Location: "Buried at [[St. Andral's Church]]"
 First met: "[[Session 6 - Resting place]]"
 ---

@@ -1,5 +1,5 @@
 ---
-Status: "Deceased"
+Status: "Dead"
 Affiliation: "[[Keepers of the Feather]]"
 Location: "Buried in Kolyan's grave, [[Barovia Village Church]]"
 First met: "[[Session 3 - Spawn]]"

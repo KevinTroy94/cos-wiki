@@ -1,3 +1,11 @@
+A vast plant that hides beneath the ground and lures prey with a false figure: a child kneeling and crying in a clearing. The ground around it is ringed with foliage in vivid, unnatural amber. When prey comes close, a mass of bruise-coloured flesh breaks the surface, studded with glassy bulbs and ringed with row upon row of mouths lined with yellow thorns, and barbed tendrils whip out on every side. The lure is part of the plant, and its "hair" is long threads trailing from the plant's body.
+
+It can swallow a horse and its riders whole, and slowly dissolves whatever it holds inside. [[Bodytaker Podling|Bodytaker podlings]] work alongside it.
+
+**Encounters**
+
+- [[Session 9 - Control|Session 9]]: in the woods off the road north of [[Vallaki]], it lured the party with a small, pale girl with long blonde hair, then swallowed [[Retnuh]], [[Victor Vallakovich|Victor]] and [[Buccephalus]] until [[Ignacious Teegan|Ignacious]] cut them free. Two podlings blocked the way back. Retnuh killed it.
+
 > [!statblock]
 > **Bodytaker Plant**
 >
@@ -51,12 +59,12 @@
 >
 > ***Transfer Harm.*** *Trigger:* An attack roll hits the plant while a podling is within 5 feet of the plant. *Response:* The plant halves the damage it takes from that attack, and the podling takes the other half of the damage.
 
-
-**Bodytaker Plant Sanctuary**
-
-| 1d4 | The Bodytaker Plant Grows In... |
-|:---:|---|
-| 1 | A building converted into a greenhouse. |
-| 2 | A hidden caldera or cenote. |
-| 3 | An overgrown circle of standing stones. |
-| 4 | The sanctuary of a ruined cathedral. |
+> [!dmspoiler]
+> **Bodytaker Plant Sanctuary**
+> 
+> | 1d4 | The Bodytaker Plant Grows In... |
+> |:---:|---|
+> | 1 | A building converted into a greenhouse. |
+> | 2 | A hidden caldera or cenote. |
+> | 3 | An overgrown circle of standing stones. |
+> | 4 | The sanctuary of a ruined cathedral. |

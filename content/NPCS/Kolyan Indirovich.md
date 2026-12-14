@@ -1,5 +1,5 @@
 ---
-Status: "Deceased"
+Status: "Dead"
 Affiliation: "Unaffiliated"
 Location: "Buried at [[Barovia Village Church]]"
 First met: "[[Session 2 - A Sad village of few souls]]"

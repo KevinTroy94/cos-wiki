@@ -41,6 +41,10 @@ During the attack on Vallaki, she carried the bones of St. Andral from the [[Cof
 
 At the burgomaster's mansion, [[Izek Strazni]] looked at her with fierce intensity and said he was the only one who kept her safe, and that he missed her. Ireena said she had never met the man before in her life.
 
+She was suspicious of [[Victor Vallakovich|Victor]] when Virro and Retnuh brought him downstairs. [[Fiona Wachter|Lady Wachter]] remembered visiting her father when Ireena was a small child.
+
+On the road back from [[Lake Zarovich]], riding [[Keneticut]] with [[Ignacious Teegan|Ignacious]], she met [[Strahd von Zarovich]]. He thanked the party for returning his belongings, and the armour she was wearing jerked into motion, threw her from the horse and walked her to him with Ireena stumbling inside it like a puppet on wires. "And thank you for returning my wife to me," he said.
+
 > [!dmspoiler]
 > Kolyan found Ireena as a girl at the edge of the Svalich Woods near the Pillarstone of Ravenloft, with no memory of her past. He adopted her and loved her dearly. Ireena never knew. [[Father Donavich]] knows.
 >

@@ -1,6 +1,6 @@
 ![[Pasted image 20261013173023.png]]
 
-A walled town in the valley, ruled by [[Baron Vargas Vallakovich]]. The road ends at a pair of iron gates, tall and plain and very well kept. Along either side of the approach, rows of pikes are planted in the earth, each topped with the head of a wolf, jaws frozen open, eyes long since gone. Guards in smiling armour man the gates.
+A walled town in the valley, ruled by [[Baron Vargas Vallakovich]] until his death, and now by [[Fiona Wachter|Lady Fiona Wachter]], who has renamed it Wachterburg. The road ends at a pair of iron gates, tall and plain and very well kept. Along either side of the approach, rows of pikes are planted in the earth, each topped with the head of a wolf, jaws frozen open, eyes long since gone. Guards in smiling armour man the gates.
 
 ![[wmremove-transformed.jpeg|200]]
 
@@ -22,6 +22,8 @@ The town is said to be warded against vampires. According to Father Lucian, thos
 Outside the walls, an hour's walk north, stands [[Sunset Lodge]], one of the town's punishments. Kozlov Manor, in town, has stood empty since its family was sent out to the lodge three years ago.
 
 On the night of St. Andral's feast, vampires attacked the town. Bells rang, streets burned, and the party fought their way to the church while the Order of Contentment hunted them.
+
+After the attack, [[Ignacious Teegan|Ignacious]] killed [[Baron Vargas Vallakovich|the Baron]] and showed his head to the crowd. [[Fiona Wachter|Lady Fiona Wachter]] took over in the interim, offered recompense for damage done in the attack, and declared a new name for the town: Wachterburg.
 
 > [!dmspoiler]
 > See [[Undiscovered Places/The Town of Vallaki|The Town of Vallaki]] for the full module text.

@@ -1,5 +1,5 @@
 ---
-Status: "Alive"
+Status: "Dead"
 Affiliation: "Unaffiliated"
 Location: "[[Vallaki]]"
 First met: "[[Session 5 - All will be well]]"
@@ -26,6 +26,8 @@ His son, [[Victor Vallakovich]], was out front of the mansion during the attack 
 After the attack, with the [[Order of Contentment]] arrayed around him, he told the town not to let the night rattle them, and added, almost cheerfully, that there would be fewer mouths to feed. The crowd's answer came ragged and out of step. He blamed the attack on bandits and insisted that Vallaki was, and always had been, safe from monsters. When the party protested and the crowd turned, he retreated to his mansion, flanked by guards.
 
 There, he and [[Ignacious Teegan|Ignacious]] disagreed at once on how the town should be governed. "You can't give in to darkness," the Baron said. Ignacious answered that darkness is something you have to go through, and vowed to return and kill the Baron if the crowd didn't do it first.
+
+At the urging of [[Fiona Wachter|Lady Wachter]], the party returned to the study, where he was trying to barricade the door. "Let's not do anything in haste," he said. "We can come to an arrangement. All can be well!" When he drew breath to call for his guards, Ignacious ran him through. Ignacious later showed his head to the crowd outside the mansion and proclaimed that his reign was over.
 
 > [!dmspoiler]
 > The burgomaster, Baron Vargas Vallakovich (NE male human **noble**), is a ruthless heel who prides himself on his good breeding and finely honed leadership skills. Baron Vallakovich has deluded himself into believing that hope and happiness are the keys to Vallaki's salvation. If he can make everyone in Vallaki happy, the burgomaster thinks that the town will somehow escape Strahd's grasp and return to the forgotten world whence it came.

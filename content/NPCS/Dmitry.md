@@ -1,5 +1,5 @@
 ---
-Status: "Deceased"
+Status: "Dead"
 Affiliation: "[[Order of Contentment]]"
 Location: "Burned on the road to Vallaki"
 First met: "[[Session 5 - All will be well]]"

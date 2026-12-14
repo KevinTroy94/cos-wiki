@@ -190,3 +190,9 @@ In the [[Coffin Maker's Shop|coffin maker's shop]] he staked a vampire as it res
 ## Session 8 - Unrest
 
 Ignacious tried to reason with the crowd in the square, without success. At the burgomaster's mansion he and Edric spoke with [[Izek Strazni]]. Then he ran into [[Baron Vargas Vallakovich|the Baron]], and the two immediately disagreed on how the town should be governed. When the Baron said, "You can't give in to darkness," Ignacious retorted that darkness is something you have to go through, and hold on to, in order to learn from it, and loudly proclaimed that people should be allowed to express sadness. As it grew heated, he vowed to return and kill the Baron if the crowd didn't do it first. At that moment, the necklace [[Ernst Larnak]] gave him began to glow red.
+
+## Session 9 - Control
+
+The amulet [[Ernst Larnak]] gave Ignacious turned out to hold a _sending_ spell, carrying a message from [[Fiona Wachter|Lady Wachter]]. After hearing her out, the party returned to the study, and when [[Baron Vargas Vallakovich|the Baron]] drew breath to call his guards, Ignacious ran him through. He showed the Baron's head to the crowd, proclaimed his reign over, and pacified them, promising that the [[Order of Contentment]] would become a knightly order of guardsmen and that Lady Wachter would govern in the interim.
+
+On the road north, he called on Ilmater and cut [[Retnuh]], [[Victor Vallakovich|Victor]] and [[Buccephalus]] out of the [[Bodytaker Plant|monstrous plant]] with a blade full of light. At [[Lake Zarovich]] he demanded answers from [[Bluto]], and tried to stop [[Virro]] from killing him, but was distracted for a moment, and it was enough. On the road back, [[Strahd von Zarovich]] took [[Ireena Kolyana|Ireena]] from the horse they shared.

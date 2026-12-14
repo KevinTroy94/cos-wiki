@@ -1,5 +1,5 @@
 ---
-Status: "Alive"
+Status: "Dead"
 Species: "Goliath"
 Class: "Barbarian 4 (Wild Heart)"
 Affiliation: "[[Horsemen]]"
@@ -143,3 +143,9 @@ Caught at the churchyard by the Order of Contentment, Retnuh pleaded with them a
 ## Session 8 - Unrest
 
 Retnuh arrived at [[St. Andral's Church]] with [[Volenta Popofsky]] after the ritual. When the crowd in the square turned on the party, he tried to subdue them with intimidation, without success. In the burgomaster's mansion he found [[Victor Vallakovich|Victor]]'s room, and with [[Virro]] discovered Victor's notes on teleportation and two skeleton cats.
+
+## Session 9 - Control
+
+Retnuh told [[Victor Vallakovich|Victor]] he "got better" after Victor's thunderwave, fistbumped him, and invited him to come along. On the road north, he led the party toward a crying girl in the woods, and a [[Bodytaker Plant|monstrous plant]] swallowed him, Victor and [[Buccephalus]] whole. Once [[Ignacious Teegan|Ignacious]] cut them free, it was Retnuh who put his axe through its mouth and killed it. He swam out at [[Lake Zarovich]] with the others, and afterwards tried to speak to [[Arabelle]].
+
+On the road back, he greeted [[Strahd von Zarovich]] as "the magician guy," told him he'd never been given a timeline for bringing Ireena, and advised him to learn some patience. Strahd silenced him and sent Buccephalus into the sky. Retnuh cursed him silently with great vigour and several rude hand gestures. When the silence lifted, [[Volenta Popofsky|Volenta]] ran him through from behind.

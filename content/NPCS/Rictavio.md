@@ -1,5 +1,5 @@
 ---
-Status: Alive
+Status: "Alive"
 Location: "[[Blue Water Inn]]"
 First met: "[[Session 8 - Unrest]]"
 Affiliation: Unaffiliated

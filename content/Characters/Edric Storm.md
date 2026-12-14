@@ -137,6 +137,10 @@ In the [[Coffin Maker's Shop|coffin maker's shop]], [[Anastrasya Karelova]] dema
 
 When the crowd in the square turned on the party, Edric used a cantrip to make his voice boom across the square, then cast *create water* and made it rain, hoping the downpour would break up the fighting. It didn't. At the burgomaster's mansion he and Ignacious spoke with [[Izek Strazni]], and from the Vallakovich butler he learned that [[Arabelle]] had passed through the mansion and been sold to a [[Vistani]] man for a modest sum. The carriage that left afterward had gone north.
 
+## Session 9 - Control
+
+Edric spotted [[Fiona Wachter|Lady Wachter]]'s carriage waiting behind the burgomaster's mansion, asked her whether she meant to replace the Baron herself, and shut the study door behind the party before [[Baron Vargas Vallakovich|the Baron]] was killed. On the road north, one of two strange men brushed his arm and left his sleeve wet with cold dew. At [[Lake Zarovich]] he was the one who saw the boat, swam out with the others, and cast light to show the lake bed carpeted with bones. He tried to speak to [[Arabelle]] afterwards, but she would not answer.
+
 > [!dmspoiler]
 > SECRET PLAYER ONLY: 
 > Edric is allergic to shrimp

@@ -1,5 +1,5 @@
 ---
-Status: Alive
+Status: "Alive"
 Affiliation: "[[Bonegrinder Coven]]"
 Location: An old mill outside Barovia village
 First met: "[[Session 2 - A Sad village of few souls]]"

@@ -1,5 +1,5 @@
 ---
-Status: "Deceased"
+Status: "Dead"
 Location: "[[OLD SVALICH ROAD]]"
 First met: "[[Session 1 - into the mists]]"
 Affiliation: "Unaffiliated"

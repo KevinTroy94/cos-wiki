@@ -163,3 +163,9 @@ Caught at the churchyard by the Order of Contentment, Virro threw grave dirt in 
 ## Session 8 - Unrest
 
 When [[Baron Vargas Vallakovich|the Baron]] blamed the attack on bandits, Virro was loud and convincing in insisting there had been monsters in the streets, and the crowd was riled. He tried to quell them, then ran off to fetch [[Father Lucian]], who also failed. In the burgomaster's mansion he came upon a tall mirror on a dark landing, where a featureless figure of shadow stood in place of his reflection. He asked it whether it had seen a Vistani girl. It breathed on the glass and wrote **name** in the fog, and when he said "Arabelle," a wide, wicked grin split its face and it was gone. He threw the mirror to the floor in a panic, and it shattered. Afterwards he and [[Retnuh]] found [[Victor Vallakovich|Victor]]'s notes on teleportation and two skeleton cats.
+
+## Session 9 - Control
+
+Virro and [[Retnuh]] persuaded [[Victor Vallakovich|Victor]] to leave with them. On the road north, he kept his distance from the [[Bodytaker Plant|monstrous plant]] and shot arrow after arrow into it, until [[Volenta Popofsky|Volenta]] killed one of the two strange men closing in on him. "Good to see you," he called, and meant it.
+
+At [[Lake Zarovich]] he recognised the shadow lying beside [[Krogarov]]'s body as the shape from the mirror in Vallaki. He was first into the water, reached the boat first, and dove after the sack [[Bluto]] dropped, hauling it up with [[Arabelle]] inside. Afterwards, the tips of his fingers were stained an inky black that would not rub off. On shore, he went around [[Ignacious Teegan|Ignacious]] and killed Bluto with his saber, and that Vistani saber now marks the grave of Krogarov and Bluto.

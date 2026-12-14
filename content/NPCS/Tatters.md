@@ -1,5 +1,5 @@
 ---
-Status: "Animated"
+Status: "Alive"
 Affiliation: "[[Bonegrinder Coven]]"
 Location: "With the party, ridden by [[Virro]]"
 First met: "[[Session 4 - Horsemen]]"

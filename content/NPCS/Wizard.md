@@ -1,5 +1,5 @@
 ---
-Status: "Believed deceased"
+Status: "Unknown"
 Affiliation: "Unaffiliated"
 Location: "Unknown"
 First met: "Not yet met"
